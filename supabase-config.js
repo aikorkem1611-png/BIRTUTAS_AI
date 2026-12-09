@@ -1,2 +1,2 @@
-sb_secret_N5QST6me1T1EuI7AfWTI_A_jOpewh2z
-sb_publishable_dX7DzsjjvphbwD2NbTSqrg_heEIrpen
+const SUPABASE_URL = 'https://ghtripwolsrlvooewlxw.supabase.co/rest/v1/';
+const SUPABASE_ANON_KEY = 'sb_publishable_dX7DzsjjvphbwD2NbTSqrg_heEIrpen';
